@@ -1,0 +1,2 @@
+drwxrwxr-x 2 smeyye kulup 4096 Dec 13 00:43 /srv/kulup
+kulup:x:1001:smeyye
