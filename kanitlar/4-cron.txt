@@ -1,0 +1,2 @@
+*/5 * * * * /home/smeyye/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 smeyye smeyye 550 Dec 13 01:00 duyuru.sh
